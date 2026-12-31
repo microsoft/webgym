@@ -14,7 +14,7 @@ torch==2.11.0
 torchvision==0.26.0
 torchaudio==2.11.0
 transformers==5.2.0            # 5.3+ breaks Qwen3-VL get_rope_index; 5.6 breaks FSDP wrap
-sglang==0.5.12.post1          # 0.5.7 / 0.5.8 emit garbage ()\n;\n}) on Qwen3-VL (sm90)
+sglang==1.0.0          # 0.5.7 / 0.5.8 emit garbage ()\n;\n}) on Qwen3-VL (sm90)
 flashinfer-python==0.6.11.post1
 flash-attn==2.8.1             # build from source against your torch / CUDA ABI
 nvidia-cudnn-cu12>=9.15       # < 9.15 silently garbles Qwen3-VL vision features
